@@ -6,15 +6,15 @@
 /*   By: inhoufan <inhoufan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/24 17:07:26 by inhoufan          #+#    #+#             */
-/*   Updated: 2026/04/24 17:10:25 by inhoufan         ###   ########.fr       */
+/*   Updated: 2026/04/28 19:25:34 by inhoufan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_isascii(int c)
+int	ft_isascii(int c)
 {
-    if (c >= 0 && c <= 127)
-        return (1);
-    return (0);
+	if (c >= 0 && c <= 127)
+		return (1);
+	return (0);
 }

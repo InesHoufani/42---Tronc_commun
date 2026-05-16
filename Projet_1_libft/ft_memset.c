@@ -6,7 +6,7 @@
 /*   By: inhoufan <inhoufan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/24 18:28:04 by inhoufan          #+#    #+#             */
-/*   Updated: 2026/04/27 17:19:26 by inhoufan         ###   ########.fr       */
+/*   Updated: 2026/04/28 20:26:07 by inhoufan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,14 +15,14 @@
 void	*ft_memset(void *s, int c, size_t n)
 {
 	unsigned char	*temp;
-	size_t		i;
+	size_t			i;
 
-	temp = (unsigned char *)s; 
+	temp = (unsigned char *)s;
 	i = 0;
 	while (i < n)
 	{
 		temp[i] = (unsigned char)c;
 		i++;
 	}
-	return (s); 
+	return (s);
 }
